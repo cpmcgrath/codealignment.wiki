@@ -65,6 +65,7 @@ We could select the lines and **align by string** (Shortcut: **Ctrl Shift =**) o
 
 ## Before
 ![Before](http://codealignment.com/wiki/images/example2-1.png)
+
 ## After
 ![After](http://codealignment.com/wiki/images/example2-2.png)
 
@@ -74,7 +75,7 @@ But instead of aligning by “return” I prefer to align by **colon**. Why? Wel
 
 So we get back to the original state, select the lines and **align by string** (Shortcut: **Ctrl Shift =**) on **:**
 
-![After](http://codealignment.com/wiki/images/example2-3.png)
+![Best Alignment](http://codealignment.com/wiki/images/example2-3.png)
 
 Tip: After aligning by column you might want to add another space and do the alignment again. This just looks a bit neater.
 Tip 2: If there’s a particular string you align by often you can assign it to a shortcut. Read:___
