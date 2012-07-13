@@ -2,7 +2,7 @@ _Custom shortcuts were introduced in Version 4.0._
 
 Code alignment ships with existing shortcuts, but you can also add your own.
 
-From the **Align by String** screen press the **Options button**.
+From the **Align by String** screen press the **Options button**. On the left hand side select **Shortcuts**.
 
 The shortcuts screen should appear.
 
