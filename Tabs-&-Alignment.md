@@ -56,4 +56,5 @@ This is a lot of effort to go to, that you need everyone to do, and one person n
 Does your team mind if you put a space instead of a tab before an equals? Would they really be bothered by two? When team rules say, “Use tabs” they’re talking about indentation.
 
 ### In Conclusion
+
 The idea of tabs isn’t a bad thing, but in reality, the gain they give is pretty minor – It really isn’t that big a deal having to switch from 8 character indenting to 4 character indenting. But to use them right, so that you can still use code alignment properly is a huge pain.
