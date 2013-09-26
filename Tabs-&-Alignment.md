@@ -34,7 +34,7 @@ Do you think it makes navigation faster? A series of tabs must be faster to move
 Do you use tabs to make your files smaller? Your Hard Drive is measured in GBs, the difference in tabs vs spaces is measured in bytes. But it’s a javascript file and you need to send it across the web? Then use a minimizer, they’ll do a much, much better job than using tabs instead of spaces ever will.
 
 ### Is there any way tabs could be used with code alignment?
-Actually yes. In theory, tabs used properly is consistent with code alignment. This might seem contrary to my initial statements so let me clarify. **Tabs are made for indentation**. After the indentation, it just make no sense to use tabs.
+Actually yes. In theory, tabs used properly is consistent with code alignment. This might seem contrary to my initial statements so let me clarify. **Tabs are made for indentation**. After the indentation, it just makes no sense to use tabs.
 
 So if you only use tabs for indentation, and you align on the same indentation level, code alignment works perfectly…
  
