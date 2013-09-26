@@ -8,7 +8,7 @@ Many people think my opposition to tabs in Code alignment is purely from a perso
 
 Let’s start by asking the simplest question - What’s the point of tabs? Developers have different preferences. And one of them has always been how big should your indentation be? Most programs default to 4 characters so I assume this is the most common. But two or eight characters is quite common too. The tab doesn’t have a size, so by using a tab **each developer can display the code how they want.** This isn’t a bad idea at all.
 
-But how does this conflict with Code alignment? Well, code alignment is about saying, “**This is how the code should look.**” 
+But how does this conflict with Code alignment? Well, code alignment is about saying, ** “This is how the code should look.” **
 
 ### An Example
 Let’s say there are two developers sharing source code. Both use tabs. One has their tabs at 2 characters, the other at 8.
