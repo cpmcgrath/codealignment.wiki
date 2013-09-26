@@ -6,7 +6,7 @@ I’ve made it pretty clear that I’m not a fan of tabs. Code Alignment has sup
 
 Many people think my opposition to tabs in Code alignment is purely from a personal preference in the “Tabs vs Spaces” debate. It’s not. The simple truth is **there is a fundamental conflict between the purpose of tabs and the purpose of code alignment**.
 
-Let’s start by asking the simplest question - What’s the point of tabs? Developers have different preferences. And one of them has always been how big should your indentation be? Most programs default to 4 characters so I assume this is the most common. But two or eight characters is quite common too. The tab doesn’t have a size, so by using a tab **each developer can display the code how they want.** This isn’t a bad idea at all.
+Let’s start by asking the simplest question - What’s the point of tabs? Developers have different preferences. And one of them has always been how big your should indentation be. Most programs default to 4 characters so I assume this is the most common. But two or eight characters is quite common too. The tab doesn’t have a size, so by using a tab **each developer can display the code how they want.** This isn’t a bad idea at all.
 
 But how does this conflict with Code alignment? Well, code alignment is about saying, **“This is how the code should look.”**
 
