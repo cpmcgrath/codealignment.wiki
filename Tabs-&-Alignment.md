@@ -55,7 +55,7 @@ This is a lot of effort to go to, that you need everyone to do, and one person n
 
 Does your team mind if you put a space instead of a tab before an equals? Would they really be bothered by two? When team rules say, “Use tabs” they’re talking about indentation.
 
-### Okay, I'm switching what size indentation should we standardize on?
+### Okay, I'm switching. What size indentation should we standardize on?
 
 The most important thing is that you're consistent. Advantages of different sizes barely go past personal preference. That said, I would recommend 4. Why?
 
