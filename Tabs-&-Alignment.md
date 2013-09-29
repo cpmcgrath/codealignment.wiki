@@ -31,7 +31,7 @@ The 2 to 8 character difference makes it more extreme, but this problem will alw
 ### Seriously, what benefit do you get from using tabs, if you force people to use a certain size?
 Do you think it makes navigation faster? A series of tabs must be faster to move through than 4 times as many spaces, right? Except that IDEs offer great navigation shortcuts. Ctrl left, right is standard across Windows.
 
-Do you use tabs to make your files smaller? Your Hard Drive is measured in GBs, the difference in tabs vs spaces is measured in bytes. But it’s a javascript file and you need to send it across the web? Then use a minimizer, they’ll do a much, much better job than using tabs instead of spaces ever will.
+Do you use tabs to make your files smaller? Your Hard Drive is measured in GB or even TB, the difference in tabs vs spaces is measured in bytes. But it’s a Javascript file and you need to send it across the web? Then use a minifier, they’ll do a much, much better job than using tabs instead of spaces ever will.
 
 ### Is there any way tabs could be used with code alignment?
 Actually yes. In theory, tabs used properly is consistent with code alignment. This might seem contrary to my initial statements so let me clarify. **Tabs are made for indentation**. After the indentation, it just makes no sense to use tabs.
@@ -54,6 +54,16 @@ This is a lot of effort to go to, that you need everyone to do, and one person n
 ### But our team rules says to use tabs, I have to follow the rules.
 
 Does your team mind if you put a space instead of a tab before an equals? Would they really be bothered by two? When team rules say, “Use tabs” they’re talking about indentation.
+
+### Okay, I'm switching what size indentation should we standardize on?
+
+The most important thing is that you're consistent. Advantages of different sizes barely go past personal preference. That said, I would recommend 4. Why?
+
+1. It's the most commonly used size already, so least chance of annoying someone.
+
+2. I would guess 99% of developers use a 2, 4 or 8 indent. 4 is the middle number. Someone who normally uses 8 is going to be much more comfortable switching to 4 than 2. And same with people who normally use 2.
+
+But again it's not worth fighting over, if the majority of your team wants to standardize on something else, just use that. 
 
 ### In Conclusion
 
