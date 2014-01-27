@@ -18,5 +18,7 @@ Whether to align from the column where your caret is. For more details see _____
 Should be ticked if your alignment is a regex. For details on using regexes see _____
 ## Add space
 Allows you to say “If there’s not a space before this alignment, add one”.
+
+e.g. If the furthest right was x= 7 and you aligned by equals, the add space makes sure that becomes x = 7.
 ## Restore defaults
 Restores only this screen of options (and will not save the restore until you click **OK**)
