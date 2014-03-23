@@ -15,7 +15,7 @@ What to align by. You can make it as simple as a single character or make it int
 ## From caret
 Whether to align from the column where your caret is. For more details see _____
 ## Is Regex
-Should be ticked if your alignment is a regex. For details on using regexes see _____
+Should be ticked if your alignment is a regex. For details on using regexes see [Aligning using Regular expressions](Aligning-using-Regular-expressions)
 ## Add space
 Allows you to say “If there’s not a space before this alignment, add one”.
 
