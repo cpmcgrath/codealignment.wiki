@@ -25,4 +25,7 @@ That's pretty much what we want except it doesn't have the bracket check...
     \s+(?<x>[^\s\(]+)\s*\(  //Find a series of non-space, non-bracket characters after one or more spaces
                               which is followed by zero or more spaces then a bracket.
 
+The result...
+# \s+(?<x>[^\s\(]+)\s*\(
+
 You can then set this as a shortcut in [the **Shortcuts** option screen](Customise-shortcuts)
