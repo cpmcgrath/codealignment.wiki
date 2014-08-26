@@ -12,7 +12,7 @@ Moving the caret further over you can then do another alignment to get...
 
 ![Image3](http://codealignment.com/wiki/images/space3.jpg)
 
-You can also use this with Code alignment's auto selection. In the last example, you can see the caret is between the A the the G in Age but nothing is selected. If you then did an align by space all the { would line up.
+You can also use this with Code alignment's auto selection. In the last example, you can see the caret is between the A the G in Age but nothing is selected. If you then did an align by space all the { would line up.
 
 ## Second Explanation of Aligning Auto Properties
 _The following explanation was contributed by Michael Csikos._
