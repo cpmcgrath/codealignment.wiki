@@ -17,10 +17,10 @@ You can also use this with Code alignment's auto selection. In the last example,
 ## Second Explanation of Aligning Auto Properties
 _The following explanation was contributed by Michael Csikos._
 
-    public string FirstName { get; set; }        =>  public  string  FirstName { get; set; }
-    public string Surname { get; set; }          =>  public  string  Surname   { get; set; }
-    public int Age { get; private set; }         =>  public  int     Age       { get; private set; }
-    private Address Address { get;  set; }       =>  private Address Address   { get; set; }
+    public string FirstName { get; set; }  =>  public  string  FirstName { get; set; }
+    public string Surname { get; set; }    =>  public  string  Surname   { get; set; }
+    public int Age { get; private set; }   =>  public  int     Age       { get; private set; }
+    private Address Address { get;  set; } =>  private Address Address   { get; set; }
 
 "Align by space" is the answer, albeit a multi-step process. In a nutshell, you're aligning each column by space, one column at a time. "Align by space" only aligns to the right of the current caret column position.
 
