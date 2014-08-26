@@ -12,7 +12,7 @@ Moving the caret further over you can then do another alignment to get...
 
 ![Image3](http://codealignment.com/wiki/images/space3.jpg)
 
-You can also use this with Code alignment's auto selection. In the last example, you can see the caret is between the A the G in Age but nothing is selected. If you then did an align by space all the { would line up.
+You can also use this with Code alignment's auto selection. In the last example, you can see the caret is between the A and the G in Age but nothing is selected. If you then did an align by space all the { would line up.
 
 ## Second Explanation of Aligning Auto Properties
 _The following explanation was contributed by Michael Csikos._
@@ -30,4 +30,4 @@ Move the caret with the mouse or keyboard so that it is somewhere within the sho
 
 Again , move the caret to the column that is within the smallest word of the next column: "Age". Hit Ctrl+=, space.
 
-This takes a long time to read, but in practice it literally takes about four or five seconds to do align three columns. And you might have 20 lines of auto properties.
+This takes a long time to read, but in practice it literally takes about four or five seconds to align three columns. And you might have 20 lines of auto properties.
