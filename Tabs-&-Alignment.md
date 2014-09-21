@@ -28,6 +28,13 @@ The 2 to 8 character difference makes it more extreme, but this problem will alw
 
 2. Then why bother? If tabs are always 4 characters long why not use four spaces and make sure it is always viewed properly? 
 
+### Viewing Tabs In Different Programs
+If you use tabs you have to go to the effort on every editor you use to make sure the tab size is the same. And in some editors the option is not offered. 
+
+Want to read it in Notepad? A tab is 8 characters. Do you use 4 characters? Well your file will look awful. 
+
+Do you use GitHub? The Viewer on the website only displays tabs as 8 characters. If you use a different size than your alignments will be broken.
+
 ### Seriously, what benefit do you get from using tabs, if you force people to use a certain size?
 Do you think it makes navigation faster? A series of tabs must be faster to move through than 4 times as many spaces, right? Except that IDEs offer great navigation shortcuts. Ctrl left, right is standard across Windows.
 
