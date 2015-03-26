@@ -21,9 +21,9 @@ Most complex regexes will be based off the "Align by space" regex.
 
 We can manipulate it as below...
 
-    \s+(?<x>[^\s])          //Find a non-space character after one or more spaces
-    ,\s+(?<x>[^\s])         //Find a non-space, non-bracket character after a comma and one or more spaces
-    ,\s*(?<x>[^\s])         //Find a non-space, non-bracket character after a comma and zero or more spaces
+    \s+(?<x>[^\s])  //Find a non-space character after one or more spaces
+    ,\s+(?<x>[^\s]) //Find a non-space, non-bracket character after a comma and one or more spaces
+    ,\s*(?<x>[^\s]) //Find a non-space, non-bracket character after a comma and zero or more spaces
 
 The result...
 # `,\s*(?<x>[^\s])`
