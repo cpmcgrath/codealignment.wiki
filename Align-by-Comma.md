@@ -8,7 +8,7 @@ as
     [ "Item 1",     "Item 2",     "Item 3",       "Item 4" ]
     [ "Item One A", "Item Two B", "Item Three C", "Item Four D" ]
 
-We could use "Align by String" but there's a lot of spaces we don't want to align by, which means we can't use alignment chaining. Also we would have to manually add spaces to get it to align the correct spaces.
+We could use "Align by String" but there's a lot of spaces we don't want to align by, which means we can't use [[alignment chaining|Chaining-Alignments]]. Also we would have to manually add spaces to get it to align the correct spaces.
 
 What we want is to **align by the first non-space character after a comma**
 
