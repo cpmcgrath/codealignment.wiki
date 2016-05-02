@@ -1,6 +1,3 @@
-foo1("first", "second", 0);
-foo_longer_name("something", "or other", -3.65);
-
 This wiki is to show how you can create your own regexes. The end result should be able to align the following code...
 
     [ "Item 1", "Item 2", "Item 3", "Item 4" ]
