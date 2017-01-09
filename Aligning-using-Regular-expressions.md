@@ -11,3 +11,11 @@ But aligning by that would align every comma - not what you want. To handle this
 `,\s*(?<x>[^\s])`
 
 You can also set the regex flag in [the **Shortcuts** option screen](Customise-shortcuts)
+
+## Special Group Names
+There are 2 special group names - **insert** and **compare** (note: **x** is the same as compare)
+As you can image **insert** is where the spaces get added, and **compare** is used for figuring out how many spaces are needed. 
+
+If **compare** is used but **insert** is not, the spaces will be inserted at the **compare** location. By convention, in this case you should use **x**
+
+To see how to use these check out [the **Right Align** tutorial](Right-Align)
