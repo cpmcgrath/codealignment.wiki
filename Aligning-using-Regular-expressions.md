@@ -14,7 +14,7 @@ You can also set the regex flag in [the **Shortcuts** option screen](Customise-s
 
 ## Special Group Names
 There are 2 special group names - **insert** and **compare** (note: **x** is the same as compare)
-As you can image **insert** is where the spaces get added, and **compare** is used for figuring out how many spaces are needed. 
+As you can imagine **insert** is where the spaces get added, and **compare** is used for figuring out how many spaces are needed. 
 
 If **compare** is used but **insert** is not, the spaces will be inserted at the **compare** location. By convention, in this case you should use **x**
 
