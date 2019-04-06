@@ -1,4 +1,4 @@
-![Code alignment](http://www.codealignment.com/Images/CodeAlignmentIconBanner.png)
+![Code alignment](/cpmcgrath/codealignment/wiki/img/CodeAlignmentIconBanner.png)
 
 Code alignment is the practice of formatting your code vertically to improve readability.
 
