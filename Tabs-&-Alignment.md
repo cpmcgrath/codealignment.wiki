@@ -15,11 +15,11 @@ Let’s say there are two developers sharing source code. Both use tabs. One has
 
 The first developer checks in code aligned with tabs at two characters long.
 
-![Image 1](http://codealignment.com/Images/Tabs1.png) 
+![Image 1](/cpmcgrath/codealignment/wiki/img/Tabs1.png) 
 
 And then the second developer reads it…
 
-![Image 2](http://codealignment.com/Images/Tabs2.png)
+![Image 2](/cpmcgrath/codealignment/wiki/img/Tabs2.png)
 
 The 2 to 8 character difference makes it more extreme, but this problem will always happen if you align with tabs.
 
@@ -45,14 +45,14 @@ Actually yes. In theory, tabs used properly is consistent with code alignment. T
 
 So if you only use tabs for indentation, and you align on the same indentation level, code alignment works perfectly…
  
-![Image 3](http://codealignment.com/Images/Tabs3.png)
+![Image 3](/cpmcgrath/codealignment/wiki/img/Tabs3.png)
 
-![Image 4](http://codealignment.com/Images/Tabs4.png)
+![Image 4](/cpmcgrath/codealignment/wiki/img/Tabs4.png)
 
 ### That makes sense, why don’t you recommend that instead of spaces?
 Because in practice it’s just impractical. IDEs don’t have a nice option to switch between tabs used indentation and pressing the tab key after indentation (Although it really isn’t that hard to implement). And there are some cases where people confuse what’s an indentation and what’s an alignment…
 
-![Image 5](http://codealignment.com/Images/Tabs5.png)
+![Image 5](/cpmcgrath/codealignment/wiki/img/Tabs5.png)
  
 In this case the indentation isn’t simply the space at the start of the line. It’s the same indentation for all lines. And the spaces after the tabs are the alignment.
 
