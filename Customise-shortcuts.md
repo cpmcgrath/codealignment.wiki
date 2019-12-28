@@ -6,7 +6,7 @@ From the **Align by String** screen press the **Options button**. On the left ha
 
 The shortcuts screen should appear.
 
-![Shortcut screen](http://codealignment.com/wiki/images/OptionsShortcuts.png)
+![Shortcut screen](/cpmcgrath/codealignment/wiki/img/OptionsShortcuts.png)
 
 ## Key
 The key after **Ctrl Equals** to press for the alignment

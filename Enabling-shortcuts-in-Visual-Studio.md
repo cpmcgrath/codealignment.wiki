@@ -11,9 +11,9 @@ To check open **Tools > Options**. Then choose **Environment > Keyboard**.
 
 In the **Press shortcut keys** field press **Ctrl + Equals**. On first glance it might look like Code alignment owns the shortcut but by expanding the **Shortcut currently used by** you may see another shortcut owns it for Text Editor which takes preference over Global.
 
-![Visual Studio Options](http://codealignment.com/wiki/images/VSOptions1.png)
+![Visual Studio Options](/cpmcgrath/codealignment/wiki/img/VSOptions1.png)
 
 Now search for this other command in **Show commands containing** and click **Remove**.
 
 
-![Visual Studio Options](http://codealignment.com/wiki/images/VSOptions2.png)
+![Visual Studio Options](/cpmcgrath/codealignment/wiki/img/VSOptions2.png)

@@ -64,10 +64,10 @@ But with code alignment, there are advantages in keeping it on a single line too
 We could select the lines and **align by string** (Shortcut: **Ctrl Shift =**) on the word **return**, and that does a pretty good job.
 
 ## Before
-![Before](http://codealignment.com/wiki/images/example2-1.png)
+![Before](/cpmcgrath/codealignment/wiki/img/example2-1.png)
 
 ## After
-![After](http://codealignment.com/wiki/images/example2-2.png)
+![After](/cpmcgrath/codealignment/wiki/img/example2-2.png)
 
 It's almost like we're looking at a spread sheet, we have two columns – on with States and the other with cities.
 
@@ -75,7 +75,7 @@ But instead of aligning by “return” I prefer to align by **colon**. Why? Wel
 
 So we get back to the original state, select the lines and **align by string** (Shortcut: **Ctrl Shift =**) on **:**
 
-![Best Alignment](http://codealignment.com/wiki/images/example2-3.png)
+![Best Alignment](/cpmcgrath/codealignment/wiki/img/example2-3.png)
 
 Tip: After aligning by column you might want to add another space and do the alignment again. This just looks a bit neater.
 Tip 2: If there’s a particular string you align by often you can assign it to a shortcut. Read:___

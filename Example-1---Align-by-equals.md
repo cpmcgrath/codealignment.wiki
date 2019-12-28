@@ -29,13 +29,13 @@ At a quick glance, none of this is clearly shown.
 
 However, we can **select the lines** and perform **align by equals** (shortcut **Ctrl Equals Equals**)…
 ## Before
-![Before](http://codealignment.com/wiki/images/example1-1.png)
+![Before](/cpmcgrath/codealignment/wiki/img/example1-1.png)
 ## After
-![After](http://codealignment.com/wiki/images/example1-2.png)
+![After](/cpmcgrath/codealignment/wiki/img/example1-2.png)
 
 We can easily see each number is unique. The shape of our code gives us an indication that the numbers are getting bigger, and for a more through test we can quickly looking down a single column. The intent of this code is now much clearer.
 
 We can further improve this using column marking. (_Note: May not be available or may differ in your IDE, this guide works with Visual Studio & Notepad++_)
 
 Put the marker in front of the one, press **Alt Shift** then press the **down arrow** until you reach the 64, and press **space**. Now press **Alt Shift** again and then press the **up arrow** till you reach the 8 and put in another space. Now we have our ones and tens lined up.
-![Digits aligned](http://codealignment.com/wiki/images/example1-3.png)
+![Digits aligned](/cpmcgrath/codealignment/wiki/img/example1-3.png)

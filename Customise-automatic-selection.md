@@ -2,7 +2,7 @@ _This page was written for Code Alignment 6. Some of the names have changed sinc
 
 The automatic selection logic of Code alignment can be customised to suit the type of files you work with and even your coding preference.
 
-![Auto selection options screen](http://codealignment.com/wiki/images/OptionsAutoSelection.png)
+![Auto selection options screen](/cpmcgrath/codealignment/wiki/img/OptionsAutoSelection.png)
 
 From the **Align by String** screen press the **Options button**. On the left hand side select **Automatic Selection**.
 

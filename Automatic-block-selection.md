@@ -9,8 +9,8 @@ The extension starts at your caret position; it then expands up and down until i
 * )
 
 ## Examples
-![Example1](http://codealignment.com/wiki/images/automaticblockselection1.png)
+![Example1](/cpmcgrath/codealignment/wiki/img/automaticblockselection1.png)
 
-![Example2](http://codealignment.com/wiki/images/automaticblockselection2.png)
+![Example2](/cpmcgrath/codealignment/wiki/img/automaticblockselection2.png)
 
 Tip: The characters defining the start/end of a block can be customised in the Options. See ____
